@@ -4,6 +4,10 @@
 
 Research notes, one folder per topic. Each line below is a note and its one-line conclusion.
 
+## agent-evaluation
+
+- [Cheap silent-failure checks for unattended LLM-agent loops](agent-evaluation/2026-11-29-cheap-silent-failure-checks-for-unattended-llm-agent-loops.md): Gate unattended loops on executable checks; use an LLM judge only as an advisor that solves first, and audit it with ~100 human labels per class using bias-corrected intervals.
+
 ## Agentic graphs
 
 - [Spend on checks before adding agents](agentic-graphs/reports/agentic-graphs-for-ai-systems.md): No default multi-agent graphs: keep one writer, the Python runner, hybrid search and Gate v2; add deterministic gates, differently-trained review and GEPA-style evolution on a three-way split.
