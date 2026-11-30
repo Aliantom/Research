@@ -3,7 +3,7 @@
 # Cheap silent-failure checks for unattended LLM-agent loops
 
 > **TL;DR:** Gate unattended loops on executable checks; use an LLM judge only as an advisor that solves first, and audit it with ~100 human labels per class using bias-corrected intervals.
-> **Source:** research-lane weekly run 2026-11-29; question: cheap silent-failure checks for unattended LLM-agent loops (judge calibration, judge bias, human spot-check sampling)  ·  **Project:** director  ·  **Updated:** 2026-11-29
+> **Source:** research-lane weekly run 2026-11-29; question: cheap silent-failure checks for unattended LLM-agent loops (judge calibration, judge bias, human spot-check sampling)  ·  **Project:** Director strategy  ·  **Updated:** 2026-11-30
 
 Scope: a daily autonomous planner and an overnight worker run with nobody watching, and grading must not trust itself. Hardware context: a single RTX 3080 10 GB / 16 GB RAM workstation, one local model loaded at a time, no spending. Most evidence below is from hosted-model judges; transfer to 4-12B local judges is REASONED, not measured, unless stated.
 
