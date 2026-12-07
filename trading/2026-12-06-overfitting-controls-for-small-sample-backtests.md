@@ -3,7 +3,7 @@
 # Overfitting controls for small-sample backtests (tens to a few hundred trades)
 
 > **TL;DR:** DSR with an honest trial count, CSCV-PBO and Holm/BHY haircuts are CPU-cheap; at 100 trades and 20 trials a per-trade Sharpe near 0.37 is needed, so small backtests are screens only.
-> **Source:** research-lane weekly run 2026-12-06; question: multiple-testing and overfitting controls for small-sample backtests and the sample sizes they need  ·  **Project:** trading-lab  ·  **Updated:** 2026-12-06
+> **Source:** research-lane weekly run 2026-12-06; question: multiple-testing and overfitting controls for small-sample backtests and the sample sizes they need  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-07
 
 Scope: paper-only research on a single RTX 3080 10 GB / 16 GB RAM workstation. Everything below is CPU-only arithmetic on a return series; no GPU and no spending.
 
