@@ -7,6 +7,7 @@ Research notes, one folder per topic. Each line below is a note and its one-line
 ## agent-evaluation
 
 - [Cheap silent-failure checks for unattended LLM-agent loops](agent-evaluation/2026-11-29-cheap-silent-failure-checks-for-unattended-llm-agent-loops.md): Gate unattended loops on executable checks; use an LLM judge only as an advisor that solves first, and audit it with ~100 human labels per class using bias-corrected intervals.
+- [Power of paired tests on small eval sets](agent-evaluation/2026-12-13-power-of-paired-tests-on-small-eval-sets.md): A paired test needs about 300 items at 10% discordance and 620 at 20% to detect a 5-point gap at 80% power; at 50-300 items only gaps of roughly 5 to 23 points are detectable.
 
 ## Agentic graphs
 
@@ -53,6 +54,7 @@ Research notes, one folder per topic. Each line below is a note and its one-line
 ## finetune-stability
 
 - [QLoRA stability checklist for a 3-4B model on a 10 GB GPU](finetune-stability/2026-11-22-qlora-stability-checklist-for-a-3-4b-model-on-a-10-gb-gpu.md): Best-supported QLoRA practice: LoRA on all linear layers, rank 16-64, sweep LR (1e-4 to 2e-4, lower at high rank), small clean data, 3+ seeds with paired tests; early-stopping evidence is thin.
+- [Validation loss as a stop signal for small-model SFT](finetune-stability/2026-12-13-validation-loss-as-a-stop-signal-for-small-model-sft.md): Validation loss bottoms at epoch 1-2 while task scores hold or rise in four studies (0.5B-30B); pick checkpoints by a held-out task metric and use loss only as a guard, not a stop rule.
 
 ## Google ADK harness and loop courses
 
