@@ -3,7 +3,7 @@
 # Validation loss as a stop signal for small-model SFT
 
 > **TL;DR:** Validation loss bottoms at epoch 1-2 while task scores hold or rise in four studies (0.5B-30B); pick checkpoints by a held-out task metric and use loss only as a guard, not a stop rule.
-> **Source:** research-lane weekly run 2026-12-13; question: is validation loss a reliable checkpoint-selection and early-stopping signal for 3-4B LoRA fine-tuning compared with a downstream metric  ·  **Project:** finetune-lab  ·  **Updated:** 2026-12-13
+> **Source:** research-lane weekly run 2026-12-13; question: is validation loss a reliable checkpoint-selection and early-stopping signal for 3-4B LoRA fine-tuning compared with a downstream metric  ·  **Project:** finetune-lab  ·  **Updated:** 2026-12-16
 
 ## Scope and honesty about the evidence
 
