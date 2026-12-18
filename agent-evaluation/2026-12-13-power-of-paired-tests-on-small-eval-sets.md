@@ -3,7 +3,7 @@
 # Power of paired tests on small eval sets
 
 > **TL;DR:** A paired test needs about 300 items at 10% discordance and 620 at 20% to detect a 5-point gap at 80% power; at 50-300 items only gaps of roughly 5 to 23 points are detectable.
-> **Source:** research-lane weekly run 2026-12-13; question: how many items and seeds a paired exact McNemar test or paired bootstrap needs to detect a 5-point accuracy gap on a 50-300 item eval set  ·  **Project:** finetune-lab  ·  **Updated:** 2026-12-15
+> **Source:** research-lane weekly run 2026-12-13; question: how many items and seeds a paired exact McNemar test or paired bootstrap needs to detect a 5-point accuracy gap on a 50-300 item eval set  ·  **Project:** finetune-lab  ·  **Updated:** 2026-12-18
 
 ## Bottom line
 
