@@ -3,7 +3,7 @@
 # Earnings straddles vs selling into IV crush
 
 > **TL;DR:** Long straddles are unaffordable and lose on average after bid/ask; only a defined-risk short iron fly is feasible, and that is marginal and exposed to gap years.
-> **Source:** trading-lab method card knowledge/methods/earnings-straddle-ivcrush.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/earnings-straddle-ivcrush.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Long straddles are unaffordable and lose on average after bid/ask; only a defined-risk short iron fly is feasible, and that is marginal and exposed to gap years.
 

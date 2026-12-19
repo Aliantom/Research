@@ -3,7 +3,7 @@
 # Event-driven trading on 8-K items and headlines (guidance, contracts, offerings)
 
 > **TL;DR:** The tradable part after the first reaction is small and shrinking; worth only a cheap next-day-open event study, not a live method.
-> **Source:** trading-lab method card knowledge/methods/event-driven-8k.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/event-driven-8k.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** The tradable part after the first reaction is small and shrinking; worth only a cheap next-day-open event study, not a live method.
 

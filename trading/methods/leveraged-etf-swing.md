@@ -3,7 +3,7 @@
 # Leveraged ETF swing trading with trend filter (SOXL, NVDL, TQQQ)
 
 > **TL;DR:** The only way to get real dollar exposure to semis without options, but the tail is near-total loss and tonight's backtest did not support the trend filter; tiny size and forward test only.
-> **Source:** trading-lab method card knowledge/methods/leveraged-etf-swing.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/leveraged-etf-swing.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** The only way to get real dollar exposure to semis without options, but the tail is near-total loss and tonight's backtest did not support the trend filter; tiny size and forward test only.
 

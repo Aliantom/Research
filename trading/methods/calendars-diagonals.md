@@ -3,7 +3,7 @@
 # Calendars and diagonals (term-structure and earnings calendars)
 
 > **TL;DR:** Affordable at $100-$400 per position, but there is no direct evidence on calendar P&L and the post-earnings IV collapse hits both legs, so paper-only until term-structure data exists.
-> **Source:** trading-lab method card knowledge/methods/calendars-diagonals.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/calendars-diagonals.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Affordable at $100-$400 per position, but there is no direct evidence on calendar P&L and the post-earnings IV collapse hits both legs, so paper-only until term-structure data exists.
 

@@ -3,7 +3,7 @@
 # Pairs / relative-value (NVDA vs SMH, AMD vs NVDA)
 
 > **TL;DR:** Not feasible: two legs, short margin and discrete share sizes at this account size, and NVDA-vs-SMH is partly an identity.
-> **Source:** trading-lab method card knowledge/methods/pairs-relative-value.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/pairs-relative-value.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Not feasible: two legs, short margin and discrete share sizes at this account size, and NVDA-vs-SMH is partly an identity.
 

@@ -3,7 +3,7 @@
 # 0-7 DTE directional long calls/puts on single names
 
 > **TL;DR:** Feasible and closest to the owner's style, but the lowest-expectancy approach here: the buyer pays the variance premium plus spread, so it is a lottery sleeve measured against a random control.
-> **Source:** trading-lab method card knowledge/methods/zero-dte-long-options.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-29
+> **Source:** trading-lab method card knowledge/methods/zero-dte-long-options.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Feasible and closest to the owner's own style, but the lowest-expectancy approach in the file: the buyer pays the variance premium plus spread, so it is a lottery sleeve measured against a random control.
 

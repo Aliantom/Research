@@ -3,7 +3,7 @@
 # Vertical debit spreads (defined-risk directional)
 
 > **TL;DR:** Feasible and a sensible way to express a directional view, but the spread only adds friction unless the underlying signal has an edge, which is unproven.
-> **Source:** trading-lab method card knowledge/methods/vertical-debit-spreads.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/vertical-debit-spreads.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Feasible and a sensible way to express a directional view, but the spread only adds friction unless the underlying signal has an edge, which is unproven.
 

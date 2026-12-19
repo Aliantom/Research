@@ -3,7 +3,7 @@
 # LLM multi-agent trading frameworks (TradingAgents, FinMem, FinAgent, FinCon)
 
 > **TL;DR:** No credible evidence of edge: the papers are short-window and leak-prone, so treat it as a research hypothesis tested only forward on post-cutoff headlines.
-> **Source:** trading-lab method card knowledge/methods/llm-multi-agent-trading.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/llm-multi-agent-trading.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** No credible evidence of edge: the papers are short-window and leak-prone, so treat it as a research hypothesis tested only forward on post-cutoff headlines.
 

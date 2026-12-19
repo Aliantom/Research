@@ -3,7 +3,7 @@
 # GPU rental price indices as a lead indicator for AI-compute names
 
 > **TL;DR:** Untested idea: daily GPU rental price indices as a lead indicator for AI-compute stocks; collect the free indices from now and test after ~60 trading days.
-> **Source:** trading-lab method card knowledge/methods/gpu-rental-price-leadlag.yaml (overnight 2026-10-28, from verified swarm leads)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/gpu-rental-price-leadlag.yaml (overnight 2026-10-28, from verified swarm leads)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Thesis:** Daily GPU rental prices (H100/B200 hourly) measure marginal AI-compute demand before it shows up in reported revenue, so sharp moves may lead NVDA, CRWV and SMCI.
 

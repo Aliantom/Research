@@ -3,7 +3,7 @@
 # Butterflies, OPEX pinning and dealer gamma (GEX)
 
 > **TL;DR:** Cheap lottery at best: the pinning evidence ends in 2002, fees take a big bite of a $20-60 debit, and nothing supports single-name AI stocks.
-> **Source:** trading-lab method card knowledge/methods/butterflies-pinning.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/butterflies-pinning.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Cheap lottery at best: the pinning evidence ends in 2002, fees take a big bite of a $20-60 debit, and nothing supports single-name AI stocks.
 

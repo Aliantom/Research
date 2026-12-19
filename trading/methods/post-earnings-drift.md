@@ -3,7 +3,7 @@
 # Post-earnings-announcement drift (PEAD) in mega-cap tech
 
 > **TL;DR:** The literature says drift is gone in large caps, and we lack surprise data; low odds.
-> **Source:** trading-lab method card knowledge/methods/post-earnings-drift.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/post-earnings-drift.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** The literature says drift is gone in large caps, and we lack surprise data; low odds.
 

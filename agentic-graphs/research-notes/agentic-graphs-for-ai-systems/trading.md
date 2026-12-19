@@ -3,7 +3,7 @@
 # Multi-agent LLM graphs in trading and financial decision-making: evidence as of November 2026
 
 > **TL;DR:** No credible evidence (Nov 2026) that multi-agent LLM graphs add net alpha; results shrink under longer, costed, post-cutoff tests. Forward-only tests on decision quality are the defensible use.
-> **Source:** Deep-research assignment, 2026-11-02  ·  **Project:** Trading brain  ·  **Updated:** 2026-11-03
+> **Source:** Deep-research assignment, 2026-11-02  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 Research notes, not investment advice. Evidence strength is labelled. Most sources are arXiv preprints without peer review. Facts about the owner's setup come from local files and are cited by path.
 

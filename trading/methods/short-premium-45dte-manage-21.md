@@ -3,7 +3,7 @@
 # Short premium at ~45 DTE, take profits at 50%, exit at 21 DTE
 
 > **TL;DR:** Defined-risk only at this size means 2-3 positions with negative skew, and the supporting research is vendor work on naked SPY/SPX strangles.
-> **Source:** trading-lab method card knowledge/methods/short-premium-45dte-manage-21.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/short-premium-45dte-manage-21.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Defined-risk only at this size means 2-3 positions with negative skew, and the supporting research is vendor work on naked SPY/SPX strangles.
 

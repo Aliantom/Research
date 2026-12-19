@@ -3,7 +3,7 @@
 # Time-series momentum / trend following on SMH and AI-semi names
 
 > **TL;DR:** Sensible and feasible, but tonight's SMH 200-day plus VIX backtest lost badly to buy-and-hold in the confirm window, with high overfit risk.
-> **Source:** trading-lab method card knowledge/methods/time-series-momentum-semis.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/time-series-momentum-semis.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Sensible and feasible, but tonight's SMH 200-day plus VIX backtest lost badly to buy-and-hold in the confirm window, with high overfit risk.
 

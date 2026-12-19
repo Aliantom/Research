@@ -3,7 +3,7 @@
 # Intraday momentum: first half-hour predicts last half-hour
 
 > **TL;DR:** Strong index-ETF literature, but tonight's 60-day test on AI/semis found no link between the first and last half hour, and PDT limits day trades; do not rely on it.
-> **Source:** trading-lab method card knowledge/methods/intraday-momentum-first-last-half-hour.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/intraday-momentum-first-last-half-hour.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Strong index-ETF literature, but tonight's 60-day test on AI/semis found no link between the first and last half hour, and PDT limits day trades; do not rely on it.
 

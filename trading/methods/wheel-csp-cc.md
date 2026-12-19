@@ -3,7 +3,7 @@
 # The wheel: cash-secured puts then covered calls
 
 > **TL;DR:** Not feasible: one cash-secured put on a universe name needs $10,000 to $100,000+.
-> **Source:** trading-lab method card knowledge/methods/wheel-csp-cc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/wheel-csp-cc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Not feasible: one cash-secured put on a universe name needs $10,000 to $100,000+.
 

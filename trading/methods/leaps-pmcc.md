@@ -3,7 +3,7 @@
 # LEAPS and poor-man's covered calls
 
 > **TL;DR:** Not tradable at this account size: a deep in-the-money LEAPS on any universe name costs more than the account.
-> **Source:** trading-lab method card knowledge/methods/leaps-pmcc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/leaps-pmcc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Not tradable at this account size: a deep in-the-money LEAPS on any universe name costs more than the account.
 

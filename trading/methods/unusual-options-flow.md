@@ -3,7 +3,7 @@
 # Unusual options activity and put-call ratio signals
 
 > **TL;DR:** Cannot be tested properly without paid trade-level data, and retail-flow signals are noise or contrarian; do not pay for alerts out of this account.
-> **Source:** trading-lab method card knowledge/methods/unusual-options-flow.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/unusual-options-flow.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Cannot be tested properly without paid trade-level data, and retail-flow signals are noise or contrarian; do not pay for alerts out of this account.
 

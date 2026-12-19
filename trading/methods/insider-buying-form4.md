@@ -3,7 +3,7 @@
 # Insider open-market purchases (SEC Form 4)
 
 > **TL;DR:** Opportunistic insider buying has a real academic edge, but mega-cap AI insiders almost never buy, so there will be too few events to trade or even test.
-> **Source:** trading-lab method card knowledge/methods/insider-buying-form4.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/insider-buying-form4.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Opportunistic insider buying has a real academic edge, but mega-cap AI insiders almost never buy, so there will be too few events to trade or even test.
 

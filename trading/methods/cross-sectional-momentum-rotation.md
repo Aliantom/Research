@@ -3,7 +3,7 @@
 # Cross-sectional momentum / industry rotation among AI-semi names
 
 > **TL;DR:** Momentum is a real but decayed anomaly proven on broad long-short books; a top-3-of-27 AI-semis rotation can't be told from owning the beta, so edge is rated 2 and needs a random-pick placebo.
-> **Source:** trading-lab method card knowledge/methods/cross-sectional-momentum-rotation.yaml (deep pass 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-29
+> **Source:** trading-lab method card knowledge/methods/cross-sectional-momentum-rotation.yaml (deep pass 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** The anomaly is real but weaker now, and the evidence is for thousands of stocks, not 3 of 27 correlated ones. Edge 3 to 2.
 

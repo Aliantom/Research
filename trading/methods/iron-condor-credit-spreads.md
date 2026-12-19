@@ -3,7 +3,7 @@
 # Iron condors and credit spreads (defined-risk premium selling)
 
 > **TL;DR:** Poor fit for gap-prone AI names and a thin edge after four-leg costs; only XSP/SPY versions fit, and they add little.
-> **Source:** trading-lab method card knowledge/methods/iron-condor-credit-spreads.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/iron-condor-credit-spreads.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Poor fit for gap-prone AI names and a thin edge after four-leg costs; only XSP/SPY versions fit, and they add little.
 

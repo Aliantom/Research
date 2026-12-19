@@ -3,7 +3,7 @@
 # Index 0DTE (SPX/XSP/QQQ-style) incl. XSP minis
 
 > **TL;DR:** XSP is the only 0DTE vehicle that fits a small account, but the best evidence says expected net edge is about zero.
-> **Source:** trading-lab method card knowledge/methods/index-0dte-spx-xsp.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/index-0dte-spx-xsp.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** XSP is the only 0DTE vehicle that fits a small account, but the best evidence says expected net edge is about zero.
 

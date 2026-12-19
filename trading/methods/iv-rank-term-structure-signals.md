@@ -3,7 +3,7 @@
 # IV rank, term-structure and skew/spread signals as return predictors
 
 > **TL;DR:** Option-implied signals predicted returns in broad cross-sections, but the effect fades after 2008, partly reflects borrow fees and is insignificant in 2023-26 mega-caps: filters at best, edge 1.
-> **Source:** trading-lab method card knowledge/methods/iv-rank-term-structure-signals.yaml (deep pass 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-29
+> **Source:** trading-lab method card knowledge/methods/iv-rank-term-structure-signals.yaml (deep pass 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Real in the academic cross-section, weakest where we trade (liquid mega-caps). Edge 2 to 1, evidence 4 to 3.
 

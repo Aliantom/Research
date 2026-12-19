@@ -3,7 +3,7 @@
 # Calendar effects: pre-FOMC drift, OPEX week, turn-of-month
 
 > **TL;DR:** Pre-FOMC drift reportedly vanished after 2015 and expected profit per event on a small account is a few dollars; a research curiosity only.
-> **Source:** trading-lab method card knowledge/methods/seasonality-opex-fomc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/seasonality-opex-fomc.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Pre-FOMC drift reportedly vanished after 2015 and expected profit per event on a small account is a few dollars; a research curiosity only.
 

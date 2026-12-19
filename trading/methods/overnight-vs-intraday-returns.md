@@ -3,7 +3,7 @@
 # Overnight vs intraday return premium (tug of war)
 
 > **TL;DR:** Descriptively robust, but costs eat the premium for daily churn; use it as a feature (avoid holding earnings gaps), not a strategy.
-> **Source:** trading-lab method card knowledge/methods/overnight-vs-intraday-returns.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/overnight-vs-intraday-returns.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Descriptively robust, but costs eat the premium for daily churn; use it as a feature (avoid holding earnings gaps), not a strategy.
 

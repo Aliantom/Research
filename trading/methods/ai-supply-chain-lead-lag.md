@@ -3,7 +3,7 @@
 # AI supply-chain lead-lag (TSMC revenue, hyperscaler capex, DRAM pricing, Asian session)
 
 > **TL;DR:** Plausible but unproven, and likely priced in on the most-watched stocks; a free Asian-session test is cheap, but this is not a tradable edge yet.
-> **Source:** trading-lab method card knowledge/methods/ai-supply-chain-lead-lag.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-10-28
+> **Source:** trading-lab method card knowledge/methods/ai-supply-chain-lead-lag.yaml (overnight 2026-10-28)  ·  **Project:** Trading brain  ·  **Updated:** 2026-12-18
 
 **Verdict:** Plausible but unproven, and likely priced in on the most-watched stocks; a free Asian-session test is cheap, but this is not a tradable edge yet.
 
