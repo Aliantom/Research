@@ -118,6 +118,7 @@ Research notes, one folder per topic. Each line below is a note and its one-line
 ## structured-extraction
 
 - [Reliable JSON extraction from small local models](structured-extraction/2026-11-16-reliable-json-extraction-from-small-local-models.md): Constrained decoding fixes JSON validity but can cost accuracy on small models; best-supported recipe: free-text answer first, then a constrained packaging call, schema in prompt, validator, one retry
+- [Reasoning before constraining for small-model JSON extraction](structured-extraction/2026-12-20-reasoning-before-constraining-for-small-model-json-extraction.md): Reasoning-first field order or a free-then-package two-call flow recovers accuracy for 3-14B models on reasoning tasks; extraction evidence is one workshop paper, so measure it on a local bank.
 
 ## trading
 
